@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">planto</string>
+    <string name="upload">Upload</string>
+    <string name="capture">Capture</string>
+</resources>
